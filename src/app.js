@@ -1,6 +1,6 @@
 const http = require('node:http');
 
-const todos = [{ id: 1, title: 'Learn GitHub Actions', done: false }];
+const todos = [{ id: 1, title: 'Learn GitHub Actions well', done: false }];
 
 function createServer() {
   return http.createServer((req, res) => {
